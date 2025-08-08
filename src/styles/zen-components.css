@@ -1,0 +1,572 @@
+/* =============================================================================
+   ZEN & POWER - REDESIGNED COMPONENT SYSTEM
+   Deep Space Theme with Spacious, Calm Design
+   ============================================================================= */
+
+/* =============================================================================
+   ZEN CARD SYSTEM - Spacious, Minimal, Elevated
+   ============================================================================= */
+
+.card-base {
+  background-color: hsl(var(--surface));
+  border: 1px solid hsl(var(--border-subtle));
+  border-radius: 0.75rem;
+  padding: var(--card-padding);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover {
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover:hover {
+  background-color: hsl(var(--surface-hover));
+  border-color: hsl(var(--border-strong));
+  transform: translateY(-1px);
+  box-shadow: 0 8px 25px -8px hsl(var(--primary-accent) / 0.2);
+}
+
+.card-expanded {
+  border-color: hsl(var(--primary-accent) / 0.3);
+  box-shadow: 0 8px 25px -8px hsl(var(--primary-accent) / 0.15);
+}
+
+/* =============================================================================
+   ZEN BUTTON SYSTEM - Clean, Purple Accented
+   ============================================================================= */
+
+.btn-base {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 0.5rem;
+  text-decoration: none;
+  user-select: none;
+  padding: var(--spacing-md) var(--spacing-lg);
+  font-size: 0.875rem;
+}
+
+.btn-primary {
+  background-color: hsl(var(--primary-accent));
+  color: hsl(var(--text-on-accent));
+  box-shadow: 0 4px 12px -4px hsl(var(--primary-accent) / 0.4);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: hsl(var(--primary-accent-hover));
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px -6px hsl(var(--primary-accent) / 0.5);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: hsl(var(--text-primary));
+  border: 1px solid hsl(var(--border-strong));
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: hsl(var(--surface-hover));
+  border-color: hsl(var(--primary-accent));
+  color: hsl(var(--primary-accent));
+}
+
+.btn-danger {
+  background-color: hsl(var(--accent-red));
+  color: hsl(var(--text-on-accent));
+}
+
+.btn-danger:hover:not(:disabled) {
+  background-color: hsl(var(--accent-red) / 0.9);
+  transform: scale(1.02);
+}
+
+.btn-small {
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: 0.75rem;
+  gap: var(--spacing-xs);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-base:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+/* =============================================================================
+   ZEN INPUT SYSTEM - Minimal, Focus on Content
+   ============================================================================= */
+
+.input-base {
+  padding: var(--spacing-md);
+  border-radius: 0.5rem;
+  border: 1px solid hsl(var(--border-strong));
+  background-color: hsl(var(--background));
+  color: hsl(var(--text-primary));
+  font-size: 0.875rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  outline: none;
+}
+
+.input-base:focus {
+  border-color: hsl(var(--primary-accent));
+  box-shadow: 0 0 0 3px hsl(var(--primary-accent) / 0.1);
+}
+
+/* =============================================================================
+   ZEN TYPOGRAPHY SYSTEM - Soft, Readable
+   ============================================================================= */
+
+.text-primary { 
+  color: hsl(var(--text-primary)); 
+}
+
+.text-secondary { 
+  color: hsl(var(--text-secondary)); 
+}
+
+.text-tertiary { 
+  color: hsl(var(--text-tertiary)); 
+}
+
+.text-on-accent { 
+  color: hsl(var(--text-on-accent)); 
+}
+
+.text-highlight { 
+  color: hsl(var(--primary-accent)); 
+}
+
+.text-success { 
+  color: hsl(var(--accent-green)); 
+}
+
+.text-warning { 
+  color: hsl(var(--accent-orange)); 
+}
+
+.text-danger { 
+  color: hsl(var(--accent-red)); 
+}
+
+.text-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: hsl(var(--text-primary));
+  margin-bottom: var(--spacing-md);
+}
+
+.text-subtitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: hsl(var(--text-primary));
+  margin-bottom: var(--spacing-sm);
+}
+
+.text-section-title {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: hsl(var(--text-primary));
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.text-description {
+  font-size: 0.75rem;
+  color: hsl(var(--text-secondary));
+  line-height: 1.5;
+}
+
+.text-mono {
+  font-family: 'JetBrains Mono', 'Monaco', 'Menlo', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* =============================================================================
+   ZEN BADGE SYSTEM - Subtle Information Tags
+   ============================================================================= */
+
+.badge-base {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: 0.375rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.badge-numeric {
+  background-color: hsl(var(--accent-orange) / 0.15);
+  color: hsl(var(--accent-orange));
+  border: 1px solid hsl(var(--accent-orange) / 0.3);
+}
+
+.badge-categorical {
+  background-color: hsl(var(--accent-green) / 0.15);
+  color: hsl(var(--accent-green));
+  border: 1px solid hsl(var(--accent-green) / 0.3);
+}
+
+.badge-success {
+  background-color: hsl(var(--accent-green) / 0.15);
+  color: hsl(var(--accent-green));
+  border: 1px solid hsl(var(--accent-green) / 0.3);
+}
+
+.badge-warning {
+  background-color: hsl(var(--accent-orange) / 0.15);
+  color: hsl(var(--accent-orange));
+  border: 1px solid hsl(var(--accent-orange) / 0.3);
+}
+
+/* =============================================================================
+   ZEN LAYOUT SYSTEM - Spacious, Flowing
+   ============================================================================= */
+
+.app-container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  overflow: hidden;
+  background-color: hsl(var(--background));
+  gap: 1px; /* Subtle separator between panels */
+}
+
+.panel-left {
+  width: 18rem;
+  padding: var(--panel-padding);
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+  background-color: hsl(var(--surface));
+  overflow-y: auto;
+}
+
+.panel-center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: hsl(var(--background));
+  padding: var(--panel-padding);
+  gap: var(--spacing-md);
+  min-width: 0; /* Prevent flex overflow */
+}
+
+.panel-right {
+  width: 22rem;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: hsl(var(--surface));
+  overflow: hidden;
+}
+
+/* =============================================================================
+   ZEN FLEX UTILITIES - Clean Layout Helpers
+   ============================================================================= */
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-col-gap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--element-gap);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-sm);
+}
+
+/* =============================================================================
+   ZEN ANALYSIS PANEL - Spacious Column Details
+   ============================================================================= */
+
+.analysis-header {
+  padding: var(--panel-padding);
+  border-bottom: 1px solid hsl(var(--border-subtle));
+  flex-shrink: 0;
+}
+
+.analysis-overview {
+  padding: var(--panel-padding);
+  border-bottom: 1px solid hsl(var(--border-subtle));
+  flex-shrink: 0;
+}
+
+.analysis-column-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: var(--panel-padding);
+  min-height: 0;
+}
+
+.analysis-column-list {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  padding-right: var(--spacing-sm);
+}
+
+.column-card-header {
+  cursor: pointer;
+  padding: var(--spacing-md);
+  border-radius: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.column-card-editor {
+  padding: var(--spacing-lg);
+  border-top: 1px solid hsl(var(--border-subtle));
+  background-color: hsl(var(--background));
+  border-radius: 0 0 0.75rem 0.75rem;
+}
+
+/* =============================================================================
+   ZEN STATS DISPLAY - Clean Data Presentation
+   ============================================================================= */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-sm);
+}
+
+.stats-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-md);
+}
+
+.stat-item {
+  text-align: center;
+  padding: var(--spacing-md);
+  background-color: hsl(var(--background));
+  border-radius: 0.5rem;
+  border: 1px solid hsl(var(--border-subtle));
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: var(--spacing-xs);
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: hsl(var(--text-secondary));
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.stat-item-rows .stat-value { color: hsl(var(--accent-green)); }
+.stat-item-columns .stat-value { color: hsl(var(--primary-accent)); }
+.stat-item-numeric .stat-value { color: hsl(var(--accent-orange)); }
+.stat-item-categorical .stat-value { color: hsl(var(--accent-green)); }
+
+/* =============================================================================
+   ZEN TABLE SYSTEM - Clean Data Display
+   ============================================================================= */
+
+.table-container {
+  flex: 1;
+  background-color: hsl(var(--surface));
+  border-radius: 0.75rem;
+  border: 1px solid hsl(var(--border-subtle));
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.table-header {
+  background-color: hsl(var(--background));
+  border-bottom: 1px solid hsl(var(--border-subtle));
+  padding: var(--spacing-lg);
+  flex-shrink: 0;
+}
+
+.table-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.table-search {
+  flex: 1;
+  max-width: 20rem;
+}
+
+.table-wrapper {
+  flex: 1;
+  overflow: auto;
+  min-height: 0;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.table-header-cell {
+  background-color: hsl(var(--background));
+  color: hsl(var(--text-primary));
+  font-weight: 600;
+  text-align: left;
+  padding: var(--spacing-md);
+  border-bottom: 2px solid hsl(var(--border-strong));
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.table-cell {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-bottom: 1px solid hsl(var(--border-subtle));
+  color: hsl(var(--text-primary));
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  max-width: 150px;
+}
+
+.table-row:hover {
+  background-color: hsl(var(--surface-hover));
+}
+
+/* =============================================================================
+   ZEN ANIMATIONS - Smooth, Calming Transitions
+   ============================================================================= */
+
+.animate-slide-down {
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.animate-slide-down-collapsed {
+  max-height: 0;
+  opacity: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.animate-slide-down-expanded {
+  max-height: 2000px;
+  opacity: 1;
+}
+
+.loading-spinner {
+  width: 2rem;
+  height: 2rem;
+  border: 3px solid hsl(var(--border-subtle));
+  border-top: 3px solid hsl(var(--primary-accent));
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: var(--spacing-lg) auto;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* =============================================================================
+   ZEN UTILITIES - Spacious Design Helpers
+   ============================================================================= */
+
+.separator {
+  border-top: 1px solid hsl(var(--border-subtle));
+  margin: var(--section-gap) 0;
+  padding-top: var(--section-gap);
+}
+
+.separator-strong {
+  border-top: 2px solid hsl(var(--border-strong));
+  margin: var(--section-gap) 0;
+  padding-top: var(--section-gap);
+}
+
+.null-section {
+  padding: var(--spacing-md);
+  border-radius: 0.5rem;
+  border: 1px solid hsl(var(--border-subtle));
+  background-color: hsl(var(--background));
+}
+
+.null-section-high {
+  border-color: hsl(var(--accent-orange) / 0.3);
+  background-color: hsl(var(--accent-orange) / 0.05);
+}
+
+.null-section-low {
+  border-color: hsl(var(--accent-green) / 0.3);
+  background-color: hsl(var(--accent-green) / 0.05);
+}
+
+/* =============================================================================
+   ZEN RESPONSIVE DESIGN - Maintain Calm on All Screens
+   ============================================================================= */
+
+@media (max-width: 1200px) {
+  .panel-left {
+    width: 16rem;
+  }
+  
+  .panel-right {
+    width: 20rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+  }
+  
+  .panel-left,
+  .panel-right,
+  .panel-center {
+    width: 100%;
+    height: auto;
+  }
+  
+  .stats-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
